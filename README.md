@@ -1,31 +1,31 @@
 # PPG Translate
 
-People Playground translation mod (BepInEx plugin). 11 languages: English, 简体中文, Español, Français, Português (Brasil), Русский, Deutsch, 日本語, Türkçe, 한국어, Polski.
+BepInEx-плагин для перевода People Playground. 11 языков: English, 简体中文, Español, Français, Português (Brasil), Русский, Deutsch, 日本語, Türkçe, 한국어, Polski.
 
-- Language button in the main menu. The text changes on the spot, no restart.
-- Menus, settings, item names and descriptions, map names and labels on items are translated.
-- Works with the game's safe mode (BepInEx plugin, no Mod Enabler needed).
-- Japanese, Korean and Chinese fonts are included.
-- No internet access, no changes to game files or saves.
+- Кнопка выбора языка в главном меню. Текст меняется сразу, без перезапуска.
+- Переведены меню, настройки, названия и описания предметов, названия карт, надписи на предметах.
+- Работает в безопасном режиме игры (это BepInEx-плагин, Mod Enabler не нужен).
+- В комплекте шрифты для японского, корейского и китайского.
+- В интернет не лезет, файлы игры и сохранения не трогает.
 
-## Install
+## Установка
 
-Download the x64 archive from Releases, copy everything into the game folder next to `People Playground.exe` and start the game. Full per-language guides are in the [`INSTALL/`](INSTALL/) folder.
+Скачайте x64-архив из Releases, распакуйте содержимое в папку игры рядом с `People Playground.exe`, запустите игру. Инструкции по языкам лежат в [`INSTALL/`](INSTALL/).
 
-## For developers
+## Для разработчиков
 
-Harmony patches the text setters of `TMPro.TMP_Text` and `UnityEngine.UI.Text`. Lookup order: exact match, then trimmed and case-insensitive, then templates (`{0}` numbers, `{s}` and `{t}` text), then pieces between rich text tags. Results are cached; every two seconds the plugin also walks the visible UI. Text typed by players (displays, transmitters, input fields) is skipped.
+Harmony патчит сеттеры текста `TMPro.TMP_Text` и `UnityEngine.UI.Text`. Порядок поиска: точное совпадение, затем обрезка пробелов и регистр, потом шаблоны (`{0}` для чисел, `{s}` и `{t}` для текста), затем куски между rich-text тегами. Результаты кэшируются; раз в две секунды плагин дополнительно проходит по видимому UI. Текст, который вводит игрок (дисплеи, передатчики, поля ввода), не переводится.
 
-Dictionaries live in `translations/<language>/`, one `English<TAB>translation` pair per line, files load in alphabetical order. Put your own fixes in `50_my.txt`. A new language is one line in `src/Langs.cs` plus a folder.
+Словари лежат в `translations/<язык>/`: одна пара `English<TAB>перевод` на строку, файлы читаются по алфавиту. Свои правки кладите в `50_my.txt`. Новый язык — одна строка в `src/Langs.cs` плюс папка.
 
 ```
-src/            plugin source
-translations/   dictionaries
-tests/          dictionary tests
-tools/          build, fonts, flags, packaging
+src/            исходники плагина
+translations/   словари
+tests/          тесты словарей
+tools/          сборка, шрифты, флаги, упаковка
 ```
 
-Build:
+Сборка:
 
 ```
 BEPINEX_CORE=/path/BepInEx/core UNITY_DLL=/path/UnityEngine.dll bash tools/build.sh
@@ -33,8 +33,8 @@ python3 tools/mkfonts.py . /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.tt
 FLAGS_DIR=/path/flag-icons bash tools/mkflags.sh build/flags
 ```
 
-## License
+## Лицензии
 
-Code and dictionaries: MIT, see [LICENSE](LICENSE). Fonts: Noto Sans CJK, SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)). Flags: [flag-icons](https://github.com/lipis/flag-icons), MIT. Release archives include unmodified BepInEx 5.4.23.5 (LGPL-2.1) with its license in `LICENSES`.
+Код и словари: MIT ([LICENSE](LICENSE)). Шрифты: Noto Sans CJK, SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)). Флаги: [flag-icons](https://github.com/lipis/flag-icons), MIT. В релизных архивах лежит немодифицированный BepInEx 5.4.23.5 (LGPL-2.1) со своей лицензией в `LICENSES`.
 
-People Playground belongs to Studio Minus. This project is not affiliated with them.
+People Playground принадлежит Studio Minus. Этот проект с ними не связан.
