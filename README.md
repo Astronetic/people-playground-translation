@@ -1,4 +1,4 @@
-# PPG Translate
+﻿# PPG Translate
 
 BepInEx-плагин, который переводит People Playground. Доступно 11 языков: English, 简体中文, Español, Français, Português (Brasil), Русский, Deutsch, 日本語, Türkçe, 한국어, Polski.
 
@@ -34,3 +34,8 @@ FLAGS_DIR=/path/flag-icons bash tools/mkflags.sh build/flags
 Код и словари: MIT ([LICENSE](LICENSE)). Шрифты: Noto Sans CJK, SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)). Флаги: [flag-icons](https://github.com/lipis/flag-icons), MIT. В релизных архивах лежит немодифицированный BepInEx 5.4.23.5 (LGPL-2.1) со своей лицензией в `LICENSES`.
 
 People Playground принадлежит Studio Minus. Этот проект с ними не связан.
+
+## Скриншоты
+
+![Скриншот 1](screenshots/1.png)
+![Скриншот 2](screenshots/2.png)
