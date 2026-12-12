@@ -29,6 +29,8 @@ python3 tools/mkfonts.py . /usr/share/fonts/opentype/noto/NotoSansCJK-Regular.tt
 FLAGS_DIR=/path/flag-icons bash tools/mkflags.sh build/flags
 ```
 
+Взято за основу из [этого репозитория](https://github.com/teohanki/people-playground-translation).
+
 ## Лицензии
 
 Код и словари: MIT ([LICENSE](LICENSE)). Шрифты: Noto Sans CJK, SIL Open Font License 1.1 ([fonts/OFL.txt](fonts/OFL.txt)). Флаги: [flag-icons](https://github.com/lipis/flag-icons), MIT. В релизных архивах лежит немодифицированный BepInEx 5.4.23.5 (LGPL-2.1) со своей лицензией в `LICENSES`.
@@ -39,5 +41,3 @@ People Playground принадлежит Studio Minus. Этот проект с 
 
 ![Скриншот 1](screenshots/1.png)
 ![Скриншот 2](screenshots/2.png)
-
-????? ?? ?????? ?? [????? ???????????](https://github.com/teohanki/people-playground-translation).
